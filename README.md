@@ -1,22 +1,15 @@
-# github-final-project
+# This is the README.md file for the **github-final-project**
 
-## Simple Interest Calculator
-
-This project contains a bash script that calculates simple interest. It is the first step in moving our micro-finance startup's code from Subversion (SVN) to Git, as part of our mission to empower and provide opportunities to low income individuals.
-
-Simple interest is calculated with the formula:
+A calculator that calculates simple interest given principal, annual rate of interest and time period in years.
 
 ```
-Simple Interest = (Principal x Rate x Time) / 100
+Input:
+   p, principal amount
+   t, time period in years
+   r, annual rate of interest
+Output
+   simple interest = p*t*r/100
 ```
-
-The script asks the user for three inputs:
-
-- Principal amount
-- Annual rate of interest (in percent)
-- Time period (in years)
-
-It then prints the simple interest.
 
 ## How to run
 
@@ -27,7 +20,7 @@ chmod +x simple-interest.sh
 
 ## Contributing
 
-Contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and follow our [Code of Conduct](CODE_OF_CONDUCT.md).
+All contributions are welcome. Please read [CONTRIBUTING.md](CONTRIBUTING.md) and follow our [Code of Conduct](CODE_OF_CONDUCT.md).
 
 ## License
 
